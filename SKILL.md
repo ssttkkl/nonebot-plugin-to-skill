@@ -827,7 +827,7 @@ python scripts/<command>.py [args]
 ## Setup
 
 ```bash
-cd ~/.openclaw/workspace/skills/<skill-name>
+cd <skill-dir>
 # Use uv (recommended)
 uv sync
 # Or the package manager used by the original project
@@ -911,7 +911,7 @@ dev-dependencies = [
 Initialization:
 
 ```bash
-cd ~/.openclaw/workspace/skills/<skill-name>
+cd <skill-dir>
 uv init  # If pyproject.toml doesn't exist yet
 uv add httpx pydantic  # Add dependencies
 uv sync  # Create virtual environment and install
@@ -976,7 +976,7 @@ poetry install
 Test each converted command:
 
 ```bash
-cd ~/.openclaw/workspace/skills/<skill-name>
+cd <skill-dir>
 
 # Using uv (recommended)
 uv run python scripts/<cmd>.py --help
@@ -1440,7 +1440,7 @@ uv run python scripts/majsoul-records.py PlayerNickname [--three] [--room {gold,
 ## Setup
 
 ```bash
-cd ~/.openclaw/workspace/skills/majsoul-cli
+cd <skill-dir>
 uv sync
 
 ```
